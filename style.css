@@ -1,0 +1,69 @@
+:root {
+  --ink: #15243b;
+  --muted: #52647a;
+  --blue: #245bd6;
+  --line: #dce5f1;
+  --soft: #f1f6ff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+a { color: var(--blue); }
+a:focus-visible, button:focus-visible { outline: 3px solid #e08d20; outline-offset: 4px; }
+.container { width: min(1080px, 90%); margin: 0 auto; }
+.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { font-size: 1.7rem; font-weight: 800; color: var(--ink); text-decoration: none; letter-spacing: -2px; }
+.brand span, .dot { color: var(--blue); }
+nav { display: flex; gap: 24px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+nav a:hover, .text-link:hover { color: var(--blue); text-decoration: underline; }
+.menu-button { display: none; background: white; color: var(--ink); border: 1px solid var(--line); padding: 8px 15px; border-radius: 8px; font: inherit; }
+.hero { background: linear-gradient(125deg, #fff 15%, #e9f2ff 100%); padding: 82px 0; }
+.hero-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 52px; align-items: center; }
+.eyebrow { margin: 0 0 12px; color: var(--blue); font-weight: 700; font-size: .78rem; letter-spacing: .14em; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { font-size: clamp(3rem, 7vw, 5.6rem); line-height: 1.02; letter-spacing: -.055em; margin-bottom: 20px; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.035em; line-height: 1.15; margin-bottom: 16px; }
+h3 { line-height: 1.3; margin-bottom: 8px; }
+.intro, .section-text { color: var(--muted); font-size: 1.12rem; max-width: 680px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.button { display: inline-block; text-decoration: none; padding: 11px 19px; border-radius: 9px; font-weight: 650; border: 1px solid var(--blue); }
+.primary { background: var(--blue); color: #fff; }
+.primary:hover { background: #1949b6; }
+.secondary { background: #fff; color: var(--blue); }
+.secondary:hover { background: var(--soft); }
+.profile-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 30px; box-shadow: 0 16px 42px #244e8b16; }
+.monogram { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 20px; background: #dceaff; color: var(--blue); font-weight: 800; font-size: 1.8rem; margin-bottom: 20px; }
+.card-name { font-size: 1.3rem; font-weight: 700; margin-bottom: 0; }
+.muted, .profile-detail span, .education-list p, .project p, .contact-email { color: var(--muted); }
+.profile-detail { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; border-top: 1px solid var(--line); padding: 12px 0; font-size: .9rem; }
+.section { padding: 64px 0; }
+.tinted { background: var(--soft); }
+.subheading { margin: 26px 0 12px; }
+.tags { display: flex; gap: 10px; flex-wrap: wrap; }
+.tags span, .tag, .label { display: inline-block; background: #e4eeff; color: #214eae; border-radius: 20px; padding: 4px 12px; font-size: .85rem; font-weight: 650; }
+.education-list { display: grid; gap: 12px; margin-top: 24px; }
+.education-list article, .project { background: #fff; border: 1px solid var(--line); border-radius: 15px; padding: 22px; }
+.education-list h3 { margin: 10px 0 3px; }
+.education-list p { margin-bottom: 0; }
+.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 24px 0; }
+.number { display: block; font-size: .85rem; font-weight: 700; color: var(--blue); margin-bottom: 12px; }
+.project p { margin-bottom: 16px; }
+.text-link { font-weight: 650; }
+.contact-email { margin: 14px 0 0; overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .9rem; }
+@media (max-width: 700px) {
+  .header-inner { flex-wrap: wrap; padding: 12px 0; }
+  .js-ready .menu-button { display: block; }
+  nav { width: 100%; flex-wrap: wrap; gap: 14px; padding-bottom: 8px; }
+  .js-ready nav { display: none; }
+  .js-ready nav.open { display: flex; }
+  .hero-grid, .project-grid { grid-template-columns: 1fr; }
+  .hero { padding: 48px 0; }
+  .hero-grid { gap: 28px; }
+  .section { padding: 44px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
